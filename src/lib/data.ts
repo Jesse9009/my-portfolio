@@ -59,14 +59,6 @@ export const ABOUT_DETAILS = [
   { label: 'LinkedIn', value: LINKEDIN_URL.replace('https://', '') },
 ];
 
-export const BLOG_TOPICS = [
-  'React',
-  'TypeScript',
-  'CSS',
-  'Dev tooling',
-  'Learning in public',
-];
-
 export const BLOG_POSTS = [
   // {
   //   title: 'My First Blog Post',

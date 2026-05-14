@@ -16,7 +16,7 @@ export default function Projects() {
         </p>
         <div className="grid grid-cols-[repeat(auto-fill,minmax(300px,1fr))] gap-6 mt-14">
           {PROJECTS.map((p, i) => (
-            <div key={p.name} className={`group bg-bg2 border border-border rounded-card overflow-hidden transition-[border-color,transform,box-shadow] duration-300 cursor-pointer flex flex-col hover:border-accent-mid hover:-translate-y-1 hover:shadow-[0_16px_40px_oklch(0_0_0/0.25)] reveal reveal-delay-${i + 1}`}>
+            <div key={p.name} className={`group bg-bg2 border border-border rounded-card overflow-hidden transition-[border-color_0.25s,transform_0.3s_cubic-bezier(.34,1.2,.64,1),box-shadow_0.3s] cursor-pointer flex flex-col hover:border-accent-mid hover:-translate-y-1 hover:shadow-[0_16px_40px_oklch(0_0_0/0.25)] reveal reveal-delay-${i + 1}`}>
               <div className="h-[180px] bg-bg3 flex items-center justify-center border-b border-border text-[0.72rem] text-text3 font-mono tracking-[0.05em] relative overflow-hidden">
                 <div className="absolute inset-0 bg-[repeating-linear-gradient(-45deg,transparent_0px,transparent_12px,var(--color-border)_12px,var(--color-border)_13px)]" />
                 <span className="relative z-[1] bg-bg3 py-[0.25rem] px-3 border border-border rounded-[4px]">{p.thumb}</span>
