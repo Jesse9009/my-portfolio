@@ -3,20 +3,22 @@ import { GithubIcon, LinkedinIcon } from './Icons';
 
 export default function Hero() {
   return (
-    <section id="hero">
-      <div className="section-inner">
-        <div className="hero-eyebrow reveal">Available for work</div>
-        <h1 className="hero-name reveal reveal-delay-1">
+    <section id="hero" className="min-h-screen flex flex-col justify-center pt-[calc(4rem+4rem)] px-[clamp(1.5rem,5vw,4rem)] pb-[clamp(5rem,10vw,9rem)]">
+      <div className="max-w-[960px] mx-auto">
+        <div className="text-[0.8rem] font-medium tracking-[0.15em] uppercase text-accent mb-6 flex items-center gap-3 before:content-[''] before:block before:w-8 before:h-px before:bg-accent reveal">
+          Available for work
+        </div>
+        <h1 className="font-heading text-[clamp(3.5rem,9vw,7.5rem)] font-bold leading-[0.95] tracking-[-0.04em] text-text mb-5 reveal reveal-delay-1">
           Jesse
           <br />
-          <span className="line2">Anderson</span>
+          <span className="text-accent">Anderson</span>
         </h1>
-        <p className="hero-tagline reveal reveal-delay-2">
+        <p className="text-[clamp(1rem,2.2vw,1.3rem)] font-light text-text2 max-w-[480px] leading-[1.65] mb-11 [text-wrap:pretty] reveal reveal-delay-2">
           Frontend developer who enjoys learning and building.
         </p>
-        <div className="hero-actions reveal reveal-delay-3">
+        <div className="flex gap-4 flex-wrap reveal reveal-delay-3">
           {PROJECTS.length > 0 && (
-            <a href="#projects" className="btn-primary">
+            <a href="#projects" className="inline-flex items-center gap-2 px-7 py-3 bg-accent text-white font-body text-[0.9rem] font-medium rounded-card no-underline transition-[opacity,transform] duration-200 border-none cursor-pointer hover:opacity-[0.88] hover:-translate-y-px">
               View my work
             </a>
           )}
@@ -24,7 +26,7 @@ export default function Hero() {
             href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-ghost"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border text-text2 font-body text-[0.9rem] font-medium rounded-card no-underline transition-[border-color,color,transform] duration-200 cursor-pointer hover:border-accent-mid hover:text-accent hover:-translate-y-px"
           >
             <GithubIcon /> GitHub
           </a>
@@ -32,17 +34,17 @@ export default function Hero() {
             href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="btn-ghost"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border text-text2 font-body text-[0.9rem] font-medium rounded-card no-underline transition-[border-color,color,transform] duration-200 cursor-pointer hover:border-accent-mid hover:text-accent hover:-translate-y-px"
           >
             <LinkedinIcon /> LinkedIn
           </a>
         </div>
-        <p className="hero-wip reveal reveal-delay-4">
-          <span className="wip-dot" />
+        <p className="mt-8 inline-flex items-center gap-[0.6rem] text-[0.82rem] text-text3 italic reveal reveal-delay-4">
+          <span className="inline-block w-[7px] h-[7px] rounded-full bg-accent opacity-60 shrink-0 animate-[wipPulse_2.8s_ease-in-out_infinite]" />
           This site is a work in progress — just like me.
         </p>
-        <div className="hero-scroll-hint reveal reveal-delay-4">
-          <span className="scroll-line" />
+        <div className="mt-12 flex items-center gap-3 text-[0.78rem] text-text3 tracking-[0.05em] reveal reveal-delay-4">
+          <span className="w-12 h-px bg-text3 animate-[scrollPulse_2.5s_ease-in-out_infinite]" />
           <span>scroll to explore</span>
         </div>
       </div>
