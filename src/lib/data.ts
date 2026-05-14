@@ -51,15 +51,7 @@ export const SKILLS = [
   },
   {
     title: 'Tooling',
-    chips: [
-      'Claude Code',
-      'Git',
-      'GitHub',
-      'Vite',
-      'Webpack',
-      'ESLint',
-      'Prettier',
-    ],
+    chips: ['Git', 'GitHub', 'Vite', 'Webpack', 'ESLint', 'Prettier'],
   },
 ];
 
@@ -67,7 +59,7 @@ export const ABOUT_DETAILS = [
   { label: 'Role', value: 'Software Engineer' },
   {
     label: 'Focus',
-    value: 'Frontend Development · Modern Web Applications · Backend Growth',
+    value: 'Frontend Development · React & TypeScript · Backend Growth',
   },
   { label: 'Status', value: 'Open to opportunities' },
   { label: 'GitHub', value: GITHUB_URL.replace('https://', '') },

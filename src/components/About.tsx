@@ -20,7 +20,7 @@ export default function About() {
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-1">
               I&apos;m{' '}
               <strong className="text-text font-medium">Jesse Anderson</strong>,
-              a frontend-focused software developer with a passion for building
+              a frontend-focused software engineer with a passion for building
               clean, performant web experiences.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-2">
@@ -28,21 +28,20 @@ export default function About() {
               <strong className="text-text font-medium">React</strong> and{' '}
               <strong className="text-text font-medium">TypeScript</strong>,
               where I enjoy creating intuitive user experiences and thoughtful
-              interfaces. Recently, I've been expanding further into backend
-              development and full stack architecture, working more with APIs,
-              data flow, application structure, and the systems that power
-              modern web products.
+              interfaces. Lately, I've developed a growing interest in backend
+              development and the architecture behind modern web applications —
+              how systems are designed, how data moves, and how everything
+              connects under the hood.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-3">
               I enjoy learning, solving problems collaboratively, and continuing
               to grow into a well-rounded full stack engineer.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-4">
-              I&apos;m currently open to new opportunities. I&apos;m especially
-              interested in opportunities where I can continue deepening my
-              frontend expertise while growing into more full stack
-              responsibilities over time. If you think we&apos;d be a good fit,
-              let&apos;s connect.
+              I&apos;m currently open to new opportunities, ideally roles where
+              I can contribute on the frontend while continuing to grow into
+              full stack responsibilities. If that sounds like a fit, let&apos;s
+              connect.
             </p>
           </div>
           <div className="flex flex-col gap-4 reveal reveal-delay-2">
