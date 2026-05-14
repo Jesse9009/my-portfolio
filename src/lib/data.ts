@@ -2,7 +2,7 @@ export const GITHUB_URL = 'https://github.com/Jesse9009';
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/jesseanderson12/';
 
-export const PROJECTS = [
+export const PROJECTS: { name: string; desc: string; tags: string[]; thumb: string; github: string; live: string }[] = [
   // {
   //   name: 'Project One',
   //   desc: 'A placeholder for your first project. Drop in your real project name, a 1–2 sentence description, and links.',
