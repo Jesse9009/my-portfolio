@@ -12,7 +12,7 @@ export default function Hero() {
           <span className="line2">Anderson</span>
         </h1>
         <p className="hero-tagline reveal reveal-delay-2">
-          Frontend engineer who enjoys learning and building.
+          Frontend developer who enjoys learning and building.
         </p>
         <div className="hero-actions reveal reveal-delay-3">
           {PROJECTS.length > 0 && (

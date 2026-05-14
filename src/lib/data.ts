@@ -52,7 +52,7 @@ export const SKILLS = [
 ];
 
 export const ABOUT_DETAILS = [
-  { label: 'Role', value: 'Frontend Engineer' },
+  { label: 'Role', value: 'Frontend Developer' },
   { label: 'Focus', value: 'React · TypeScript · UI' },
   { label: 'Status', value: 'Open to opportunities' },
   { label: 'GitHub', value: GITHUB_URL.replace('https://', '') },

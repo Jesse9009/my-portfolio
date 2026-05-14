@@ -8,7 +8,7 @@ export default function Footer() {
         <div>
           <div className="footer-name">Jesse Anderson</div>
           <div className="footer-copy">
-            Frontend Engineer · {new Date().getFullYear()}
+            Frontend Developer · {new Date().getFullYear()}
           </div>
         </div>
         <div className="footer-socials">

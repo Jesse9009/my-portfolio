@@ -1,4 +1,4 @@
-import { ABOUT_DETAILS } from "@/lib/data";
+import { ABOUT_DETAILS } from '@/lib/data';
 
 export default function About() {
   return (
@@ -13,18 +13,20 @@ export default function About() {
         <div className="about-grid">
           <div className="about-bio">
             <p className="reveal reveal-delay-1">
-              I&apos;m <strong>Jesse Anderson</strong>, a frontend software engineer with a passion
-              for crafting clean, performant web experiences. I care deeply about the details —
-              from pixel-perfect UIs to smooth interactions.
+              I&apos;m <strong>Jesse Anderson</strong>, a frontend software
+              developer with a passion for crafting clean, performant web
+              experiences. I care deeply about the details — from pixel-perfect
+              UIs to smooth interactions.
             </p>
             <p className="reveal reveal-delay-2">
-              My stack centers around <strong>React</strong> and <strong>TypeScript</strong>,
-              paired with tools like Tailwind, GraphQL, and REST APIs. I&apos;m always learning and
-              looking for new challenges.
+              My stack centers around <strong>React</strong> and{' '}
+              <strong>TypeScript</strong>, paired with tools like Tailwind,
+              GraphQL, and REST APIs. I&apos;m always learning and looking for
+              new challenges.
             </p>
             <p className="reveal reveal-delay-3">
-              I&apos;m currently open to new opportunities — if you think we&apos;d be a good fit,
-              let&apos;s connect.
+              I&apos;m currently open to new opportunities — if you think
+              we&apos;d be a good fit, let&apos;s connect.
             </p>
           </div>
           <div className="about-details reveal reveal-delay-2">

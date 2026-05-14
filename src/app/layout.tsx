@@ -1,23 +1,23 @@
-import type { Metadata } from "next";
-import { Space_Grotesk, DM_Sans } from "next/font/google";
-import "./globals.css";
+import type { Metadata } from 'next';
+import { Space_Grotesk, DM_Sans } from 'next/font/google';
+import './globals.css';
 
 const spaceGrotesk = Space_Grotesk({
-  variable: "--font-space-grotesk",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  variable: '--font-space-grotesk',
+  subsets: ['latin'],
+  weight: ['300', '400', '500', '600', '700'],
 });
 
 const dmSans = DM_Sans({
-  variable: "--font-dm-sans",
-  subsets: ["latin"],
-  weight: ["300", "400", "500"],
-  style: ["normal", "italic"],
+  variable: '--font-dm-sans',
+  subsets: ['latin'],
+  weight: ['300', '400', '500'],
+  style: ['normal', 'italic'],
 });
 
 export const metadata: Metadata = {
-  title: "Jesse Anderson — Frontend Engineer",
-  description: "Frontend engineer who enjoys learning and building.",
+  title: 'Jesse Anderson — Frontend Developer',
+  description: 'Frontend developer who enjoys learning and building.',
 };
 
 export default function RootLayout({
