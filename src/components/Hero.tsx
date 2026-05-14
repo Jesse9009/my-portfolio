@@ -1,4 +1,5 @@
-import { GithubIcon, LinkedinIcon } from "./Icons";
+import { GITHUB_URL, LINKEDIN_URL, PROJECTS } from '@/lib/data';
+import { GithubIcon, LinkedinIcon } from './Icons';
 
 export default function Hero() {
   return (
@@ -14,11 +15,13 @@ export default function Hero() {
           Frontend engineer who enjoys learning and building.
         </p>
         <div className="hero-actions reveal reveal-delay-3">
-          <a href="#projects" className="btn-primary">
-            View my work
-          </a>
+          {PROJECTS.length > 0 && (
+            <a href="#projects" className="btn-primary">
+              View my work
+            </a>
+          )}
           <a
-            href="https://github.com"
+            href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost"
@@ -26,7 +29,7 @@ export default function Hero() {
             <GithubIcon /> GitHub
           </a>
           <a
-            href="https://linkedin.com"
+            href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="btn-ghost"

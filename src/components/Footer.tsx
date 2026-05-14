@@ -1,4 +1,5 @@
-import { GithubIcon, LinkedinIcon } from "./Icons";
+import { GITHUB_URL, LINKEDIN_URL } from '@/lib/data';
+import { GithubIcon, LinkedinIcon } from './Icons';
 
 export default function Footer() {
   return (
@@ -12,7 +13,7 @@ export default function Footer() {
         </div>
         <div className="footer-socials">
           <a
-            href="https://github.com"
+            href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="social-icon"
@@ -21,7 +22,7 @@ export default function Footer() {
             <GithubIcon />
           </a>
           <a
-            href="https://linkedin.com"
+            href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="social-icon"
