@@ -16,7 +16,7 @@ export default function Skills() {
         <p className="text-base text-text2 leading-[1.7] max-w-[540px] [text-wrap:pretty] reveal reveal-delay-2">
           Tools and technologies I reach for day-to-day.
         </p>
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(320px,1fr))] gap-6 mt-14">
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(320px,1fr))] gap-6 mt-10 mb-10">
           {SKILLS.map((group, i) => (
             <div
               key={group.title}
@@ -37,6 +37,36 @@ export default function Skills() {
               </div>
             </div>
           ))}
+        </div>
+        <div>
+          <h3 className="text-[clamp(1rem,3vw,1.5rem)] font-bold tracking-[-0.03em] text-text mb-4 leading-[1.1] reveal reveal-delay-1">
+            Working with AI
+          </h3>
+          <p className="text-base text-text2 mb-3 leading-[1.7] [text-wrap:pretty] reveal reveal-delay-2">
+            AI tools have become a meaningful part of how I work as a developer
+            by helping me learn faster, move more efficiently, and tackle
+            problems outside my comfort zone.
+          </p>
+          <p className="text-base text-text2 mb-3 leading-[1.7] [text-wrap:pretty] reveal reveal-delay-2">
+            Planning before implementation has become a key part of my workflow,
+            using AI tools to think through architecture and break down tasks. I
+            work primarily with{' '}
+            <strong className="text-text font-medium">GitHub Copilot</strong>,{' '}
+            <strong className="text-text font-medium">Claude Code</strong>, and{' '}
+            <strong className="text-text font-medium">OpenCode</strong>.
+          </p>
+          <p className="text-base text-text2 mb-3 leading-[1.7] [text-wrap:pretty] reveal reveal-delay-3">
+            I&apos;ve also written custom agent skills: structured, reusable
+            prompts built for specific tasks. This gave me practical experience
+            with prompt engineering and taught me how to get consistent,
+            reliable output from language models, including when to trust that
+            output and when to push back on it.
+          </p>
+          <p className="text-base text-text2 leading-[1.7] [text-wrap:pretty] reveal reveal-delay-3">
+            The architectural decisions, debugging judgment, and code ownership
+            stay with me. I think of these tools as a way to move faster and
+            think more clearly.
+          </p>
         </div>
       </div>
     </section>
