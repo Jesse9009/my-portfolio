@@ -61,3 +61,14 @@
   0%, 100% { opacity: 0.3; width: 32px; }
   50%       { opacity: 1;   width: 56px; }
 }
+
+/* Temp bridge — removed in Task 3 when Hero.tsx is converted */
+.wip-dot {
+  display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--color-accent); opacity: 0.6; flex-shrink: 0;
+  animation: wipPulse 2.8s ease-in-out infinite;
+}
+.scroll-line {
+  width: 48px; height: 1px; background: var(--color-text3);
+  animation: scrollPulse 2.5s ease-in-out infinite;
+}
