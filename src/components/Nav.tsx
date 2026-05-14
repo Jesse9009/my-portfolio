@@ -28,7 +28,7 @@ export default function Nav() {
         {PROJECTS.length > 0 && <a href="#projects" className="text-sm font-medium text-text2 no-underline transition-colors duration-200 tracking-[0.01em] hover:text-text">Projects</a>}
         {BLOG_POSTS.length > 0 && <a href="#blog" className="text-sm font-medium text-text2 no-underline transition-colors duration-200 tracking-[0.01em] hover:text-text">Blog</a>}
         <button
-          className="bg-bg3 border border-border rounded-full w-11 h-[26px] cursor-pointer relative shrink-0 transition-[background] duration-300 after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:w-[18px] after:h-[18px] after:rounded-full after:bg-accent after:transition-transform after:duration-[250ms] after:[transition-timing-function:cubic-bezier(.34,1.56,.64,1)] dark:after:translate-x-[18px]"
+          className="bg-bg3 border border-border rounded-full w-11 h-[26px] cursor-pointer relative shrink-0 transition-[background] duration-300 after:content-[''] after:absolute after:top-[3px] after:left-[3px] after:w-[18px] after:h-[18px] after:rounded-full after:bg-accent after:transition-transform after:duration-[250ms] after:[transition-timing-function:cubic-bezier(.34,1.56,.64,1)] after:translate-x-[18px] dark:after:translate-x-0"
           onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
           aria-label="Toggle theme"
         />
