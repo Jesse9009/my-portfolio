@@ -3,7 +3,10 @@ import { GithubIcon, LinkedinIcon } from './Icons';
 
 export default function Hero() {
   return (
-    <section id="hero" className="min-h-screen flex flex-col justify-center pt-[calc(4rem+4rem)] px-[clamp(1.5rem,5vw,4rem)] pb-[clamp(5rem,10vw,9rem)]">
+    <section
+      id="hero"
+      className="min-h-screen flex flex-col justify-center pt-[calc(4rem+4rem)] px-[clamp(1.5rem,5vw,4rem)] pb-[clamp(5rem,10vw,9rem)]"
+    >
       <div className="max-w-[960px] mx-auto">
         <div className="text-[0.8rem] font-medium tracking-[0.15em] uppercase text-accent mb-6 flex items-center gap-3 before:content-[''] before:block before:w-8 before:h-px before:bg-accent reveal">
           Available for work
@@ -14,11 +17,15 @@ export default function Hero() {
           <span className="text-accent">Anderson</span>
         </h1>
         <p className="text-[clamp(1rem,2.2vw,1.3rem)] font-light text-text2 max-w-[480px] leading-[1.65] mb-11 [text-wrap:pretty] reveal reveal-delay-2">
-          Frontend developer who enjoys learning and building.
+          Software developer specializing in frontend development with a growing
+          interest in backend systems and full stack architecture.
         </p>
         <div className="flex gap-4 flex-wrap reveal reveal-delay-3">
           {PROJECTS.length > 0 && (
-            <a href="#projects" className="inline-flex items-center gap-2 px-7 py-3 bg-accent text-white font-body text-[0.9rem] font-medium rounded-card no-underline transition-[opacity,transform] duration-200 border-none cursor-pointer hover:opacity-[0.88] hover:-translate-y-px">
+            <a
+              href="#projects"
+              className="inline-flex items-center gap-2 px-7 py-3 bg-accent text-white font-body text-[0.9rem] font-medium rounded-card no-underline transition-[opacity,transform] duration-200 border-none cursor-pointer hover:opacity-[0.88]"
+            >
               View my work
             </a>
           )}
@@ -26,7 +33,7 @@ export default function Hero() {
             href={GITHUB_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border text-text2 font-body text-[0.9rem] font-medium rounded-card no-underline transition-[border-color,color,transform] duration-200 cursor-pointer hover:border-accent-mid hover:text-accent hover:-translate-y-px"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border text-text2 font-body text-[0.9rem] font-medium rounded-card no-underline transition-[border-color,color,transform] duration-200 cursor-pointer hover:border-accent-mid hover:text-accent"
           >
             <GithubIcon /> GitHub
           </a>
@@ -34,7 +41,7 @@ export default function Hero() {
             href={LINKEDIN_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border text-text2 font-body text-[0.9rem] font-medium rounded-card no-underline transition-[border-color,color,transform] duration-200 cursor-pointer hover:border-accent-mid hover:text-accent hover:-translate-y-px"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-transparent border border-border text-text2 font-body text-[0.9rem] font-medium rounded-card no-underline transition-[border-color,color,transform] duration-200 cursor-pointer hover:border-accent-mid hover:text-accent"
           >
             <LinkedinIcon /> LinkedIn
           </a>

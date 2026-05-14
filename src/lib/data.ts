@@ -1,8 +1,15 @@
 export const GITHUB_URL = 'https://github.com/Jesse9009';
 
-export const LINKEDIN_URL = 'https://www.linkedin.com/in/jesseanderson12/';
+export const LINKEDIN_URL = 'https://linkedin.com/in/jesseanderson12/';
 
-export const PROJECTS: { name: string; desc: string; tags: string[]; thumb: string; github: string; live: string }[] = [
+export const PROJECTS: {
+  name: string;
+  desc: string;
+  tags: string[];
+  thumb: string;
+  github: string;
+  live: string;
+}[] = [
   // {
   //   name: 'Project One',
   //   desc: 'A placeholder for your first project. Drop in your real project name, a 1–2 sentence description, and links.',
@@ -32,28 +39,36 @@ export const PROJECTS: { name: string; desc: string; tags: string[]; thumb: stri
 export const SKILLS = [
   {
     title: 'Frontend',
-    chips: [
-      'React',
-      'TypeScript',
-      'Tailwind CSS',
-      'HTML5',
-      'CSS3',
-      'JavaScript',
-    ],
+    chips: ['React', 'TypeScript', 'Tailwind', 'JavaScript'],
   },
   {
-    title: 'Data & APIs',
-    chips: ['GraphQL', 'REST', 'Apollo Client', 'Axios', 'JSON'],
+    title: 'APIs & Data',
+    chips: ['GraphQL', 'REST APIs', 'Apollo Client', 'JSON'],
+  },
+  {
+    title: 'Backend & Infrastructure',
+    chips: ['Node.js', 'Express', 'PostgreSQL', 'AWS'],
   },
   {
     title: 'Tooling',
-    chips: ['Vite', 'Webpack', 'Git', 'GitHub', 'npm', 'VS Code'],
+    chips: [
+      'Claude Code',
+      'Git',
+      'GitHub',
+      'Vite',
+      'Webpack',
+      'ESLint',
+      'Prettier',
+    ],
   },
 ];
 
 export const ABOUT_DETAILS = [
-  { label: 'Role', value: 'Frontend Developer' },
-  { label: 'Focus', value: 'React · TypeScript · UI' },
+  { label: 'Role', value: 'Software Engineer' },
+  {
+    label: 'Focus',
+    value: 'Frontend Development · Modern Web Applications · Backend Growth',
+  },
   { label: 'Status', value: 'Open to opportunities' },
   { label: 'GitHub', value: GITHUB_URL.replace('https://', '') },
   { label: 'LinkedIn', value: LINKEDIN_URL.replace('https://', '') },

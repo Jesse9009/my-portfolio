@@ -6,9 +6,11 @@ export default function Footer() {
     <footer className="py-12 px-[clamp(1.5rem,5vw,4rem)] border-t border-border">
       <div className="max-w-[960px] mx-auto flex items-center justify-between gap-6 flex-wrap">
         <div>
-          <div className="font-heading text-[0.9rem] font-semibold text-text2 tracking-[-0.01em]">Jesse Anderson</div>
+          <div className="font-heading text-[0.9rem] font-semibold text-text2 tracking-[-0.01em]">
+            Jesse Anderson
+          </div>
           <div className="text-[0.8rem] text-text3">
-            Frontend Developer · {new Date().getFullYear()}
+            Software Engineer · {new Date().getFullYear()}
           </div>
         </div>
         <div className="flex gap-3">

@@ -16,8 +16,8 @@ const dmSans = DM_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Jesse Anderson — Frontend Developer',
-  description: 'Frontend developer who enjoys learning and building.',
+  title: 'Jesse Anderson — Software Engineer',
+  description: 'Software Engineer who enjoys learning and building.',
 };
 
 export default function RootLayout({
