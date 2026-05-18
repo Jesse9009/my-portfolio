@@ -17,9 +17,9 @@ export default function Hero() {
           <span className="text-accent">Anderson</span>
         </h1>
         <p className="text-[clamp(1rem,2.2vw,1.3rem)] font-light text-text2 max-w-[480px] leading-[1.65] mb-11 [text-wrap:pretty] reveal reveal-delay-2">
-          Frontend-focused software engineer with hands-on experience in React
-          and TypeScript, actively building backend skills in Node.js, Express,
-          and PostgreSQL.
+          Software engineer with 6+ years building across the full stack.
+          Frontend-focused, with real experience in backend APIs, cloud
+          infrastructure, and end-to-end feature delivery.
         </p>
         <div className="flex gap-4 flex-wrap reveal reveal-delay-3">
           {PROJECTS.length > 0 && (
@@ -47,10 +47,10 @@ export default function Hero() {
             <LinkedinIcon /> LinkedIn
           </a>
         </div>
-        <p className="mt-8 inline-flex items-center gap-[0.6rem] text-[0.82rem] text-text3 italic reveal reveal-delay-4">
+        {/* <p className="mt-8 inline-flex items-center gap-[0.6rem] text-[0.82rem] text-text3 italic reveal reveal-delay-4">
           <span className="inline-block w-[7px] h-[7px] rounded-full bg-accent opacity-60 shrink-0 animate-[wipPulse_2.8s_ease-in-out_infinite]" />
           This site is a work in progress — just like me.
-        </p>
+        </p> */}
         <div className="mt-12 flex items-center gap-3 text-[0.78rem] text-text3 tracking-[0.05em] reveal reveal-delay-4">
           <span className="w-12 h-px bg-text3 animate-[scrollPulse_2.5s_ease-in-out_infinite]" />
           <span>scroll to explore</span>
