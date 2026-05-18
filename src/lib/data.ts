@@ -39,19 +39,43 @@ export const PROJECTS: {
 export const SKILLS = [
   {
     title: 'Frontend',
-    chips: ['React', 'TypeScript', 'Tailwind', 'JavaScript'],
+    chips: [
+      'React',
+      'TypeScript',
+      'JavaScript',
+      'Vue.js',
+      'Tailwind',
+      'Styled Components',
+      'Accessibility (a11y)',
+    ],
   },
   {
-    title: 'APIs & Data',
-    chips: ['GraphQL', 'REST APIs', 'Apollo Client', 'JSON'],
+    title: 'Backend & APIs',
+    chips: [
+      'Node.js',
+      'Express',
+      'GraphQL',
+      'REST APIs',
+      'Apollo Client',
+      'Drizzle ORM',
+      'PostgreSQL',
+    ],
   },
   {
-    title: 'Backend & Infrastructure',
-    chips: ['Node.js', 'Express', 'PostgreSQL', 'AWS'],
+    title: 'Cloud & DevOps',
+    chips: ['AWS', 'Terraform', 'GitHub Actions', 'CI/CD'],
   },
   {
-    title: 'Tooling',
-    chips: ['Git', 'GitHub', 'Vite', 'Webpack', 'ESLint', 'Prettier'],
+    title: 'Testing & Tooling',
+    chips: [
+      'Jest',
+      'React Testing Library',
+      'Vite',
+      'Webpack',
+      'ESLint',
+      'Prettier',
+      'Git',
+    ],
   },
 ];
 
@@ -59,7 +83,7 @@ export const ABOUT_DETAILS = [
   { label: 'Role', value: 'Software Engineer' },
   {
     label: 'Focus',
-    value: 'Frontend Development · React & TypeScript · Backend Growth',
+    value: 'Frontend · React & TypeScript · Node.js & APIs · AWS & Cloud',
   },
   { label: 'Status', value: 'Open to opportunities' },
   { label: 'GitHub', value: GITHUB_URL.replace('https://', '') },

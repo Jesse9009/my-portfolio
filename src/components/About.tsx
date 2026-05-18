@@ -20,28 +20,28 @@ export default function About() {
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-1">
               I&apos;m{' '}
               <strong className="text-text font-medium">Jesse Anderson</strong>,
-              a frontend-focused software engineer with a passion for building
-              clean, performant web experiences.
+              a software engineer specializing in frontend development with deep
+              experience in{' '}
+              <strong className="text-text font-medium">React</strong> and{' '}
+              <strong className="text-text font-medium">TypeScript</strong>.
+              Beyond the UI, I&apos;ve built and integrated backend services
+              with Node.js, Express, and GraphQL, worked on serverless
+              event-driven systems on AWS, and taken features from concept to
+              production across the full stack.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-2">
-              My experience has centered around{' '}
-              <strong className="text-text font-medium">React</strong> and{' '}
-              <strong className="text-text font-medium">TypeScript</strong>,
-              where I enjoy creating intuitive user experiences and thoughtful
-              interfaces. Lately, I've developed a growing interest in backend
-              development and the architecture behind modern web applications —
-              how systems are designed, how data moves, and how everything
-              connects under the hood.
-            </p>
-            <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-3">
-              I enjoy learning, solving problems collaboratively, and continuing
-              to grow into a well-rounded full stack engineer.
+              I&apos;m genuinely curious about how things work — how systems are
+              designed, how data moves, and how everything connects under the
+              hood. That curiosity has pushed me to grow beyond the frontend,
+              and I&apos;m always looking to deepen my understanding of the full
+              picture.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-4">
-              I&apos;m currently open to new opportunities, ideally roles where
-              I can contribute on the frontend while continuing to grow into
-              full stack responsibilities. If that sounds like a fit, let&apos;s
-              connect.
+              I enjoy learning, solving problems collaboratively, and continuing
+              to grow as an engineer. I&apos;m currently open to new
+              opportunities where I can contribute on the frontend while
+              continuing to expand across the stack. If that sounds like a fit,
+              let's connect.
             </p>
           </div>
           <div className="flex flex-col gap-4 reveal reveal-delay-2">
