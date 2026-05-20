@@ -15,29 +15,31 @@ export default function Footer() {
             {new Date().getFullYear()}
           </div>
         </div>
-        <div className="flex gap-3">
-          <a
-            href={GITHUB_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-9 h-9 border border-border rounded-[8px] flex items-center justify-center text-text3 no-underline transition-[color,border-color] duration-200 hover:text-accent hover:border-accent-mid"
-            aria-label="GitHub"
-          >
-            <GithubIcon />
-          </a>
-          <a
-            href={LINKEDIN_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="w-9 h-9 border border-border rounded-[8px] flex items-center justify-center text-text3 no-underline transition-[color,border-color] duration-200 hover:text-accent hover:border-accent-mid"
-            aria-label="LinkedIn"
-          >
-            <LinkedinIcon />
-          </a>
+        <div className="flex w-full md:w-auto justify-between">
+          <div className="flex gap-3">
+            <a
+              href={GITHUB_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-9 h-9 border border-border rounded-[8px] flex items-center justify-center text-text3 no-underline transition-[color,border-color] duration-200 hover:text-accent hover:border-accent-mid"
+              aria-label="GitHub"
+            >
+              <GithubIcon />
+            </a>
+            <a
+              href={LINKEDIN_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-9 h-9 border border-border rounded-[8px] flex items-center justify-center text-text3 no-underline transition-[color,border-color] duration-200 hover:text-accent hover:border-accent-mid"
+              aria-label="LinkedIn"
+            >
+              <LinkedinIcon />
+            </a>
+          </div>
           <img
             src={rebelLoon.src}
             alt="Rebel Loon"
-            className="w-10 h-10 ml-20"
+            className="w-9 h-9 md:ml-9 self-end"
           />
         </div>
       </div>

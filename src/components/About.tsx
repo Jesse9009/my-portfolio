@@ -16,7 +16,7 @@ export default function About() {
           for the web
         </h2>
         <div className="grid grid-cols-2 gap-[5rem] mt-14 items-start max-[680px]:grid-cols-1 max-[680px]:gap-10">
-          <div>
+          <div className="max-[680px]:order-last">
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-1">
               I'm{' '}
               <strong className="text-text font-medium">Jesse Anderson</strong>,
