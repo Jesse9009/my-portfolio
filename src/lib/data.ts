@@ -83,11 +83,9 @@ export const ABOUT_DETAILS = [
   { label: 'Role', value: 'Software Engineer' },
   {
     label: 'Focus',
-    value: 'Frontend · React & TypeScript · Node.js & APIs · AWS & Cloud',
+    value: 'Frontend · Full Stack · Meaningful Impact',
   },
-  { label: 'Status', value: 'Open to opportunities' },
-  { label: 'GitHub', value: GITHUB_URL.replace('https://', '') },
-  { label: 'LinkedIn', value: LINKEDIN_URL.replace('https://', '') },
+  { label: 'Status', value: 'Open to mission-driven work' },
 ];
 
 export const BLOG_POSTS = [

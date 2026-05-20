@@ -1,5 +1,6 @@
 import { GITHUB_URL, LINKEDIN_URL } from '@/lib/data';
 import { GithubIcon, LinkedinIcon } from './Icons';
+import rebelLoon from '@/assets/rebel-loon.svg';
 
 export default function Footer() {
   return (
@@ -10,7 +11,8 @@ export default function Footer() {
             Jesse Anderson
           </div>
           <div className="text-[0.8rem] text-text3">
-            Software Engineer · {new Date().getFullYear()}
+            Software Engineer · Building things that matter ·{' '}
+            {new Date().getFullYear()}
           </div>
         </div>
         <div className="flex gap-3">
@@ -32,6 +34,11 @@ export default function Footer() {
           >
             <LinkedinIcon />
           </a>
+          <img
+            src={rebelLoon.src}
+            alt="Rebel Loon"
+            className="w-10 h-10 ml-20"
+          />
         </div>
       </div>
     </footer>
