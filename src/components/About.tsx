@@ -18,30 +18,32 @@ export default function About() {
         <div className="grid grid-cols-2 gap-[5rem] mt-14 items-start max-[680px]:grid-cols-1 max-[680px]:gap-10">
           <div>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-1">
-              I&apos;m{' '}
+              I'm{' '}
               <strong className="text-text font-medium">Jesse Anderson</strong>,
               a software engineer specializing in frontend development with deep
               experience in{' '}
               <strong className="text-text font-medium">React</strong> and{' '}
               <strong className="text-text font-medium">TypeScript</strong>.
-              Beyond the UI, I&apos;ve built and integrated backend services
-              with Node.js, Express, and GraphQL, worked on serverless
-              event-driven systems on AWS, and taken features from concept to
-              production across the full stack.
+              Beyond the UI, I've built and integrated backend services with
+              Node.js, Express, and GraphQL, worked on serverless event-driven
+              systems on AWS, and taken features from concept to production
+              across the full stack.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-2">
-              I&apos;m genuinely curious about how things work — how systems are
+              I'm genuinely curious about how things work — how systems are
               designed, how data moves, and how everything connects under the
               hood. That curiosity has pushed me to grow beyond the frontend,
-              and I&apos;m always looking to deepen my understanding of the full
-              picture.
+              and I'm continuing to deepen my understanding of backend and
+              systems design while staying closely connected to product and user
+              experience.
             </p>
             <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-4">
-              I enjoy learning, solving problems collaboratively, and continuing
-              to grow as an engineer. I&apos;m currently open to new
-              opportunities where I can contribute on the frontend while
-              continuing to expand across the stack. If that sounds like a fit,
-              let's connect.
+              I'm currently open to new opportunities, especially with
+              mission-driven organizations where technology can make a
+              meaningful impact on people's lives. I'm drawn to teams that
+              prioritize collaboration, mentorship, and who care deeply about
+              what they're building and who they're building it for. If that
+              sounds like a fit, let's connect.
             </p>
           </div>
           <div className="flex flex-col gap-4 reveal reveal-delay-2">
@@ -60,6 +62,18 @@ export default function About() {
             ))}
           </div>
         </div>
+        <h3 className="font-heading text-[clamp(1.25rem,2.5vw,1.75rem)] font-bold tracking-[-0.03em] text-text mt-6 mb-4 leading-[1.1] reveal reveal-delay-1">
+          Beyond the Code
+        </h3>
+        <p className="text-[1.05rem] leading-[1.8] text-text2 mb-5 [text-wrap:pretty] reveal reveal-delay-1">
+          Life outside work revolves around family — young kids, high energy,
+          and the kind of beautiful chaos you can't really prepare for. Football
+          season brings some structure to it all. I let the Vikings get my hopes
+          up every year, only to be reminded that hope and heartbreak are kind
+          of a package deal. In the quieter moments, I'm usually deep in a
+          techno-thriller audiobook, a podcast, or down a rabbit hole on
+          whatever topic caught my attention that week.
+        </p>
       </div>
     </section>
   );

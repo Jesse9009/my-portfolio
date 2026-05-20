@@ -17,9 +17,8 @@ export default function Hero() {
           <span className="text-accent">Anderson</span>
         </h1>
         <p className="text-[clamp(1rem,2.2vw,1.3rem)] font-light text-text2 max-w-[480px] leading-[1.65] mb-11 [text-wrap:pretty] reveal reveal-delay-2">
-          Software engineer with 6+ years building across the full stack.
-          Frontend-focused, with real experience in backend APIs, cloud
-          infrastructure, and end-to-end feature delivery.
+          Husband and dad. Lifelong Minnesota sports fan. Software engineer
+          focused on meaningful impact.
         </p>
         <div className="flex gap-4 flex-wrap reveal reveal-delay-3">
           {PROJECTS.length > 0 && (
